@@ -5,12 +5,9 @@ export default function Home() {
     <main>
       <h2>Dashboard</h2>
       <p>
-        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vero
-        repellendus tempore, exercitationem odit, quasi doloremque possimus
-        recusandae alias sequi totam soluta natus iure eius, obcaecati sint
-        dolores blanditiis aspernatur quo officia iusto ut. Et, aliquid sed
-        voluptates iste cum totam, facere explicabo, fugit suscipit ratione
-        aspernatur consequuntur ex mollitia quaerat?
+        Welcome to the helpdesk. Raise a ticket when something on the website
+        or in our tools isn&apos;t working, and give it a priority so the team
+        knows what to look at first. Open any ticket to read the full details.
       </p>
 
       <div className="flex justify-center my-8">
@@ -22,22 +19,19 @@ export default function Home() {
       <h2>Company Updates</h2>
 
       <div className="card">
-        <h3>New member of the web dev team...</h3>
+        <h3>New member of the web dev team</h3>
         <p>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt, at
-          quam. Dolores omnis possimus quam soluta rerum illo laborum ullam
-          pariatur molestiae, modi beatae corrupti.
+          Please welcome Asha, who joins us as a frontend developer this week.
+          She&apos;ll be picking up UI tickets first, so expect faster fixes on
+          layout and styling issues.
         </p>
       </div>
       <div className="card">
         <h3>New website live!</h3>
         <p>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt, at
-          quam. Dolores omnis possimus quam soluta rerum illo laborum ullam
-          pariatur molestiae, modi beatae corrupti, assumenda distinctio
-          adipisci, cupiditate minima eum vitae? Similique dicta est facilis
-          debitis, autem temporibus quo repellat illum unde id iste veritatis
-          eveniet, aspernatur enim quas.
+          The redesigned company website went live on Monday. If you spot a
+          broken link, a missing image or anything that looks off, raise a
+          ticket with the page address and a short description.
         </p>
       </div>
     </main>

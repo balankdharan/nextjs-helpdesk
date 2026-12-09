@@ -1,38 +1,42 @@
 "use client";
 import Link from "next/link";
 import { useQuery } from "@tanstack/react-query";
+import { API_URL } from "@/utils/api";
 
 async function getTickets() {
-  // await new Promise((resolve) => {
-  //   setTimeout(resolve, 3000);
-  // });
-  const data = await fetch("http://localhost:4000/tickets", {
-    next: {
-      revalidate: 0,
-    },
-  });
-  return data.json();
+  const res = await fetch(`${API_URL}/tickets`, { cache: "no-store" });
+  if (!res.ok) throw new Error("Could not load tickets");
+  return res.json();
 }
 
 const TicketList = () => {
   const { data, isLoading, isError } = useQuery({
-    queryFn: async () => await getTickets(),
-    queryKey: ["tickets"], //Array according to Documentation
+    queryFn: getTickets,
+    queryKey: ["tickets"],
   });
-  // console.log("Loading", data);
 
   const tickets = data;
   if (isLoading) return "Loading...";
-  if (isError) return <div>Sorry There was an Error</div>;
+  if (isError)
+    return (
+      <div className="error">
+        Couldn&apos;t load the tickets. Is the tickets API running? (npm run
+        server)
+      </div>
+    );
   return (
     <>
       {tickets.map((ticket) => (
         <div key={ticket.id} className="card my-5">
           <Link href={`/tickets/${ticket.id}`}>
             <h3>{ticket.title}</h3>
-            <p>{ticket.body.slice(0, 200)}...</p>
+            <p>
+              {ticket.body.length > 200
+                ? `${ticket.body.slice(0, 200)}...`
+                : ticket.body}
+            </p>
             <div className={`pill ${ticket.priority}`}>
-              {ticket.priority}priority
+              {ticket.priority} priority
             </div>
           </Link>
         </div>

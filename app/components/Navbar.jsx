@@ -10,7 +10,7 @@ const Navbar = () => {
       </Link>
 
       <Link href="/">Dashboard</Link>
-      <Link href="/tickets">Ticket</Link>
+      <Link href="/tickets">Tickets</Link>
     </nav>
   );
 };

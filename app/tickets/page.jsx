@@ -20,7 +20,7 @@ const Tickets = () => {
         </div>
         <div>
           <Link href="/tickets/create">
-            <button className="btn-primary">Create tickets</button>
+            <button className="btn-primary">Create ticket</button>
           </Link>
         </div>
       </nav>

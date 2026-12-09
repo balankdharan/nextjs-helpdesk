@@ -2,94 +2,45 @@
   "tickets": [
     {
       "id": "1",
-      "title": "Fix the footer links please",
-      "body": "Lorem ipsum Triforce sit amet, Linkus Hyruleus tempus Ganondorf. Nunc ocarina sagittis quis Majoras Mask. Nulla in metus arcu. Suspendisse potenti. In vel mauris varius, consectetur Zora ipsum eget, Master Sword porttitor urna. Fusce elementum urna elit, eget eleifend velit consectetur eget. Integer vel lobortis ipsum, vitae auctor Ocarina of Time. Donec sed urna dapibus, interdum magna a, eleifend magna. Curabitur tincidunt enim a neque volutpat. Phasellus auctor magna vel nunc pretium, ut volutpat justo tristique. Pellentesque cursus convallis mauris, in tempus enim tincidunt vitae.",
+      "title": "Footer links go to the wrong pages",
+      "body": "On the new website, the 'Careers' and 'Privacy' links in the footer both open the home page. They should go to /careers and /privacy. Happens on every page, desktop and mobile.",
       "priority": "low",
-      "user_email": "mario@netninja.dev"
+      "user_email": "ravi@example.com"
     },
     {
       "id": "2",
-      "title": "Add in a new stylesheet",
-      "body": "Lorem ipsum Triforce sit amet, Linkus Hyruleus tempus Ganondorf. Nunc ocarina sagittis quis Majoras Mask. Nulla in metus arcu. Suspendisse potenti. In vel mauris varius, consectetur Zora ipsum eget, Master Sword porttitor urna. Fusce elementum urna elit, eget eleifend velit consectetur eget. Integer vel lobortis ipsum, vitae auctor Ocarina of Time. Donec sed urna dapibus, interdum magna a, eleifend magna. Curabitur tincidunt enim a neque volutpat. Phasellus auctor magna vel nunc pretium, ut volutpat justo tristique. Pellentesque cursus convallis mauris, in tempus enim tincidunt vitae.",
+      "title": "Add a print stylesheet for invoices",
+      "body": "When customers print an invoice from their account page, the navigation bar and chat widget are printed too and the table is cut off on the right. We need a print stylesheet that hides the site chrome and fits the invoice table on an A4 page.",
       "priority": "medium",
-      "user_email": "mario@netninja.dev"
+      "user_email": "ravi@example.com"
     },
     {
       "id": "3",
-      "title": "Fix the footer links",
-      "body": "Lorem ipsum Triforce sit amet, Linkus Hyruleus tempus Ganondorf. Nunc ocarina sagittis quis Majoras Mask. Nulla in metus arcu. Suspendisse potenti. In vel mauris varius, consectetur Zora ipsum eget, Master Sword porttitor urna. Fusce elementum urna elit, eget eleifend velit consectetur eget. Integer vel lobortis ipsum, vitae auctor Ocarina of Time. Donec sed urna dapibus, interdum magna a, eleifend magna. Curabitur tincidunt enim a neque volutpat. Phasellus auctor magna vel nunc pretium, ut volutpat justo tristique. Pellentesque cursus convallis mauris, in tempus enim tincidunt vitae.",
+      "title": "Checkout button does nothing on Safari",
+      "body": "Several customers report that tapping 'Place order' on iPhone Safari does nothing. No error is shown and no order is created. Chrome on the same phones works. This is blocking sales, please look at it first.",
       "priority": "high",
-      "user_email": "peach@netninja.dev"
+      "user_email": "meera@example.com"
     },
     {
-      "title": "new ",
-      "body": "Adding the feature",
+      "id": "4",
+      "title": "Password reset email goes to spam",
+      "body": "The password reset email lands in the spam folder for Gmail and Outlook users. We probably need to set up SPF and DKIM for the mail domain.",
+      "priority": "high",
+      "user_email": "arun@example.com"
+    },
+    {
+      "id": "5",
+      "title": "Dashboard charts load slowly",
+      "body": "The sales charts on the internal dashboard take around 8 seconds to appear in the morning. After that they are quick. Could we cache the daily totals?",
       "priority": "medium",
-      "user_email": "mail@gmail.com",
-      "id": "vRNf7NE"
+      "user_email": "meera@example.com"
     },
     {
-      "title": "new details",
-      "body": "need to update some UI and  add more functionality",
-      "priority": "high",
-      "user_email": "mail@gmail.com",
-      "id": "_iFgXNm"
-    },
-    {
-      "title": "Hey there",
-      "body": "testing",
+      "id": "6",
+      "title": "Update the team photo on the About page",
+      "body": "The About page still shows last year's team photo. The new photo is in the shared drive under Marketing / Website.",
       "priority": "low",
-      "user_email": "mail@gmail.com",
-      "id": "9WiTTa4"
-    },
-    {
-      "title": "hello",
-      "body": "test",
-      "priority": "high",
-      "user_email": "mail@gmail.com",
-      "id": "qJ9k-5d"
-    },
-    {
-      "title": "Hey",
-      "body": "eee",
-      "priority": "low",
-      "user_email": "mail@gmail.com",
-      "id": "zHQ3Cbu"
-    },
-    {
-      "title": "hey",
-      "body": "ca",
-      "priority": "low",
-      "user_email": "mail@gmail.com",
-      "id": "QT2KMcU"
-    },
-    {
-      "title": "when",
-      "body": "hey",
-      "priority": "low",
-      "user_email": "mail@gmail.com",
-      "id": "Cd-Jllg"
-    },
-    {
-      "title": "hii",
-      "body": "hiiiiii",
-      "priority": "low",
-      "user_email": "mail@gmail.com",
-      "id": "fr5YVG3"
-    },
-    {
-      "title": "yes",
-      "body": "11asdadadad",
-      "priority": "low",
-      "user_email": "mail@gmail.com",
-      "id": "iiQ3VDY"
-    },
-    {
-      "title": "testing",
-      "body": "please work",
-      "priority": "low",
-      "user_email": "mail@gmail.com",
-      "id": "BvnJ14U"
+      "user_email": "asha@example.com"
     }
   ]
 }
